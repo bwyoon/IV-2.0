@@ -43,22 +43,22 @@ Satellite image with its vegetation index, mountains in 3D and as a relief with 
 
 | System | File |
 |---|---|
-| Windows 10 (22H2) or 11, 64-bit | [`IntelligentView-2.0.0-windows-x64.msi`](https://github.com/bwyoon/IV-2.0/releases/tag/v2.0.0) |
-| Linux, 64-bit PC (x86-64), glibc 2.34 or newer, such as Ubuntu 22.04 | [`IntelligentView-2.0.0-linux-x64.zip`](https://github.com/bwyoon/IV-2.0/releases/tag/v2.0.0) |
+| Windows 10 (22H2) or 11, 64-bit | [`IntelligentView-2.0.1-windows-x64.msi`](https://github.com/bwyoon/IV-2.0/releases/tag/v2.0.1) |
+| Linux, 64-bit PC (x86-64), glibc 2.34 or newer, such as Ubuntu 22.04 | [`IntelligentView-2.0.1-linux-x64.zip`](https://github.com/bwyoon/IV-2.0/releases/tag/v2.0.1) |
 
 **Windows:** double-click the `.msi` file and follow the pages. If "Windows protected your PC" appears, choose "More info" > "Run anyway": the program is not signed.
 
 **Linux:**
 
-    unzip IntelligentView-2.0.0-linux-x64.zip
-    cd IntelligentView-2.0.0-linux-x64
+    unzip IntelligentView-2.0.1-linux-x64.zip
+    cd IntelligentView-2.0.1-linux-x64
     ./IntelligentView
 
 Python, NumPy, the neural networks and sample images are included.
 
 ## License
 
-Free for non-commercial use, such as research, teaching and private use. **For commercial use, contact the author** at https://github.com/bwyoon/IV/issues.
+Free for non-commercial use, such as research, teaching and private use. **For commercial use, contact the author** at https://github.com/bwyoon/IV-2.0/issues.
 
 The functions for medical images are for research and teaching, not for diagnosis.
 
